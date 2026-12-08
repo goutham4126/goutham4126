@@ -31,17 +31,22 @@
 - 🎯 **Top 1000 Global** (out of 45K+) - Smart Interviews Diamond Certificate
 - 🌟 **Top 0.1% Mathematics** - National Merit Recognition
 - 🚀 **Google Solution Challenge** - Multiple recognitions
-
+  
 <details>
 <summary>📜 <strong>View All Achievements</strong></summary>
 
-- 🥇 **Winner - Nexovate-2025** at Geetanjali College | [Certificate](https://drive.google.com/file/d/1-rDoET87_B4CPxUv5jYJnOKBO1-a06kP/view?usp=sharing)
-- 🥇 **Winner - Krithoathon 3.0** (400+ teams) | [Certificate](https://drive.google.com/file/d/1zbJAJ2obK1rh8GTmwP0TjHs5aCNfCWmz/view?usp=sharing)
-- 🥇 **Winner - Krithoathon 2.0** | [Certificate](https://drive.google.com/file/d/11KJ_9xemKHMfnxicNnoZMvdGYNItxBVH/view?usp=sharing)
-- 🥈 **2nd Place - Design-A-Thon** (536 teams) | [Certificate](https://drive.google.com/file/d/1lEeL8_TcDemXbTkHF4luSLJ3T9jiD33U/view?usp=sharing)
-- 🥉 **3rd Place - Google Solution Challenge** | [Certificate](https://drive.google.com/file/d/1PKh8A6C2NlshXKzuLNEPI3drsVe-UpSS/view?usp=sharing)
-- 🎖️ **SDG-4 Honorable Mention** - IIT Hyderabad | [Certificate](https://drive.google.com/file/d/1gr1dEyIDEwTO6ATQLqoMigcxZxRRuFsi/view?usp=sharing)
-- 💎 **Diamond Certificate** - Top 1000/45K+ Smart Interviews | [Certificate](https://smartinterviews.in/certificate/7356f45a/)
+- 🥇 **Winner – NM Hacks 2026** – National-Level Hackathon at NMIMS Hyderabad
+- 🥇 **Winner – ML Challenge Convergence 2k25R** – VNR VJIET
+- 🥇 **Winner – Nexovate-2025** at Geetanjali College | [Certificate](https://drive.google.com/file/d/1-rDoET87_B4CPxUv5jYJnOKBO1-a06kP/view?usp=sharing)
+- 🥇 **Winner – Krithoathon 3.0** (400+ teams) | [Certificate](https://drive.google.com/file/d/1zbJAJ2obK1rh8GTmwP0TjHs5aCNfCWmz/view?usp=sharing)
+- 🥇 **Winner – Krithoathon 2.0** | [Certificate](https://drive.google.com/file/d/11KJ_9xemKHMfnxicNnoZMvdGYNItxBVH/view?usp=sharing)
+- 🥈 **Runner-up – Design-A-Thon** (536 teams) | [Certificate](https://drive.google.com/file/d/1lEeL8_TcDemXbTkHF4luSLJ3T9jiD33U/view?usp=sharing)
+- 🥉 **Second Runner-up – Google Solution Challenge 2025** | [Certificate](https://drive.google.com/file/d/1PKh8A6C2NlshXKzuLNEPI3drsVe-UpSS/view?usp=sharing)
+- 🎖️ **SDG-4 Honorable Mention – IIT Hyderabad** (900+ teams) | [Certificate](https://drive.google.com/file/d/1gr1dEyIDEwTO6ATQLqoMigcxZxRRuFsi/view?usp=sharing)
+- 🏅 **Consolation Prize – Google Solution Challenge 2023** – GDGC
+- 💎 **Diamond Certificate – Smart Interviews** (Top 1000 among 45K+ participants) | [Certificate](https://smartinterviews.in/certificate/7356f45a/)
+
+</details>
 
 </details>
 
