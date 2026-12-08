@@ -15,9 +15,16 @@
 ## 🏆 Champion's Journey
 
 ### 🥇 **Recent Victories**
-- **Nexovate-2025 National Hackathon Winner** - Geetanjali College of Engineering
-- **Krithoathon 3.0 Champion** - Defeated 400+ teams nationwide
-- **Design-A-Thon Runner-up** - 2nd among 536 teams across India
+- **NM Hacks 2026 National Hackathon Winner** – NMIMS Hyderabad
+- **ML Challenge Winner – Convergence 2k25R** – VNR VJIET
+- **Nexovate-2025 National Hackathon Winner** – Geetanjali College of Engineering
+- **Krithoathon 3.0 Champion** – Winner among 400+ teams nationwide
+- **Krithoathon 2.0 Winner** – Krithomedh
+- **Google Solution Challenge 2025 – Second Runner-up** – GDGC
+- **Design-A-Thon Runner-up** – 2nd among 536 teams across India
+- **SDG-4 Honorable Mention** – IIT Hyderabad, among 900+ teams
+- **Google Solution Challenge 2023 – Consolation Prize** – GDGC
+- **ML Challenge Winner** – National-level competitive achievement
 
 ### 🎖️ **Hall of Fame**
 - 🏆 **3x National Hackathon Winner** (2024-2025)
